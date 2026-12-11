@@ -1,27 +1,10 @@
-# Ziyoda Market sayti
+# Ziyoda Market sayti (eski manzil)
 
-Xonqadagi Ziyoda Market do'koni uchun bir sahifali veb-sayt.
+Sayt yangi manzilga ko'chdi: https://ziyoda-market.onrender.com
 
-Sayt: https://suhrobrajabov830-dev.github.io/ziyoda-sayt/
+Bu sahifa (https://suhrobrajabov830-dev.github.io/ziyoda-sayt/) endi faqat
+yangi manzilga yo'naltiradi. Uni ochgan kishi avtomatik ravishda yangi saytga o'tadi.
 
-## Sahifada nimalar bor
+Yangi sayt, Telegram bot va Mini App bitta loyihada: `ziyoda-market` repozitoriyasi.
 
-- Qahva burchagi: turlari va hajmlari
-- Oziq-ovqat mahsulotlari va narxlari
-- Manzil va ish vaqti
-- Botga o'tish uchun QR-kod
-- Telefonda doim ko'rinib turadigan Telegram tugmasi
-
-## Texnologiyalar
-
-- HTML va CSS (kutubxonalarsiz)
-- GitHub Pages orqali joylashtirilgan
-- Telefonga moslashgan dizayn
-
-## Bog'liq loyiha
-
-Buyurtma qabul qiluvchi Telegram bot alohida repozitoriyda: ziyoda-market.
-
-## Holati
-
-Namunaviy sahifa. Narxlar taxminiy, do'kon ochilganda haqiqiysiga almashtiriladi.
+QR-kod (`qr.png`) Telegram botga olib boradi: https://t.me/ziyoda_market_bot
